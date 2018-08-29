@@ -16,4 +16,5 @@
 ## Contents:
 1. [Project Overview and Technical Information](https://github.com/BigOokie/skywire-wing-commander/blob/master/README.md)
 2. [Quick Start Guide](https://github.com/BigOokie/skywire-wing-commander/blob/master/QUICK-START-GUIDE.md)
-3. [Tips and Useful Commands](https://github.com/BigOokie/skywire-wing-commander/wiki/Tips-and-Useful-Commands)
+3. [Autoupdate Script](https://github.com/BigOokie/skywire-wing-commander/wiki/Autoupdate-Script)
+4. [Tips and Useful Commands](https://github.com/BigOokie/skywire-wing-commander/wiki/Tips-and-Useful-Commands)
