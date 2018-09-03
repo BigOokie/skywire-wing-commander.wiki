@@ -1,6 +1,6 @@
 # Welcome to the **Wing Commander** wiki!
 
-<img src="https://github.com/BigOokie/skywire-wing-commander/blob/master/assets/icons/WingCommanderLogoFull-600x600.png" width=250 height=250>
+<img src="https://raw.githubusercontent.com/BigOokie/wc-digital-assets/master/assets/icons/WingCommanderLogoFull-600x600.png" width=250 height=250>
 
 
 ![GitHub (pre-)release](https://img.shields.io/github/release/BigOokie/skywire-wing-commander/all.svg)
